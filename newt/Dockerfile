@@ -52,7 +52,7 @@ LABEL \
     org.opencontainers.image.vendor="Home Assistant Add-on" \
     org.opencontainers.image.authors="Elcajon" \
     org.opencontainers.image.licenses="MIT" \
-    org.opencontainers.image.url="https://github.com/elcajon-dev/repository-stable" \
+    org.opencontainers.image.url="https://github.com/homeassistant-apps/app-newt" \
     org.opencontainers.image.source="https://github.com/${BUILD_REPOSITORY}" \
     org.opencontainers.image.documentation="https://github.com/${BUILD_REPOSITORY}/blob/main/README.md" \
     org.opencontainers.image.created=${BUILD_DATE} \

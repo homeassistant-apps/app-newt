@@ -10,7 +10,7 @@ arch:
   - aarch64
   - amd64
 schema:
-  pangolin_endpoint: "str"
+  pangolin_endpoint: url
   newt_id: "str"
-  newt_secret: "str"
+  newt_secret: password
   log_level: list(trace|debug|info|notice|warning|error|fatal)?
