@@ -48,6 +48,10 @@ if bashio::config.exists log_level; then
     options+=(--log-level "$log_level")
 fi
 
+# Disable the built-in SSH server if requested
+if bashio::config.true disable_ssh; then
+    options+=(--disable-ssh)
+fi
 
 # Run Newt client
 exec /opt/newt "${options[@]}"

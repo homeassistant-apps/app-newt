@@ -13,4 +13,5 @@ schema:
   pangolin_endpoint: url
   newt_id: "str"
   newt_secret: password
+  disable_ssh: bool?
   log_level: list(trace|debug|info|notice|warning|error|fatal)?
